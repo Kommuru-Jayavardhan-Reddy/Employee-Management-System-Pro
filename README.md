@@ -68,20 +68,35 @@ python employee_manager.py
 
 ## 📸 Screenshots
 
-| 🏠 Main Menu | ➕ Add Employee |
-|-------------|----------------|
-| <img width="300" height="718" alt="Screenshot 2026-08-05 092002" src="https://github.com/user-attachments/assets/0fa99671-a21a-447c-b47e-e30dbb046a1f" />
- | <img width="300" height="365" alt="Screenshot 2026-08-05 085532" src="https://github.com/user-attachments/assets/f8831e4b-e0fc-4497-acba-565ecf2a8ee8" />
- |
+### 🏠 Main Menu
 
-| 📋 View Employees | 📊 Salary Statistics |
-|-------------------|----------------------|
-| <img width="300" height="324" alt="Screenshot 2026-08-05 085558" src="https://github.com/user-attachments/assets/4969af4d-63b7-4874-919b-8842e065ce45" />
- | <img width="300" height="490" alt="Screenshot 2026-08-05 091434" src="https://github.com/user-attachments/assets/b3125953-d0f7-42d5-a52f-e81f696cdff1" />
- |
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0fa99671-a21a-447c-b47e-e30dbb046a1f" width="650">
+</p>
 
 ---
 
+### ➕ Add Employee
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f8831e4b-e0fc-4497-acba-565ecf2a8ee8" width="650">
+</p>
+
+---
+
+### 📋 View Employees
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4969af4d-63b7-4874-919b-8842e065ce45" width="650">
+</p>
+
+---
+
+### 📊 Salary Statistics
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b3125953-d0f7-42d5-a52f-e81f696cdff1" width="650">
+</p>
 ## 🎯 Skills Demonstrated
 
 - 🏗️ Object-Oriented Programming (OOP)
