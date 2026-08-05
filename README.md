@@ -70,11 +70,15 @@ python employee_manager.py
 
 | 🏠 Main Menu | ➕ Add Employee |
 |-------------|----------------|
-| *(Add Screenshot)* | *(Add Screenshot)* |
+| <img width="300" height="718" alt="Screenshot 2026-08-05 092002" src="https://github.com/user-attachments/assets/0fa99671-a21a-447c-b47e-e30dbb046a1f" />
+ | <img width="300" height="365" alt="Screenshot 2026-08-05 085532" src="https://github.com/user-attachments/assets/f8831e4b-e0fc-4497-acba-565ecf2a8ee8" />
+ |
 
 | 📋 View Employees | 📊 Salary Statistics |
 |-------------------|----------------------|
-| *(Add Screenshot)* | *(Add Screenshot)* |
+| <img width="300" height="324" alt="Screenshot 2026-08-05 085558" src="https://github.com/user-attachments/assets/4969af4d-63b7-4874-919b-8842e065ce45" />
+ | <img width="300" height="490" alt="Screenshot 2026-08-05 091434" src="https://github.com/user-attachments/assets/b3125953-d0f7-42d5-a52f-e81f696cdff1" />
+ |
 
 ---
 
@@ -106,7 +110,5 @@ python employee_manager.py
 🎓 B.Tech – Computer Science (AI & Data Science)
 
 🌐 GitHub: https://github.com/Kommuru-Jayavardhan-Reddy
-
----
 
 ⭐ **If you found this project useful, consider giving it a Star on GitHub!**
