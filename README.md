@@ -123,6 +123,7 @@ python employee_manager.py
 **Jayavardhan Reddy Kommuru**
 
 🎓 B.Tech – Computer Science (AI & Data Science)
+📧 **Email:** <jayavardhanreddy6021@gmail.com>
 
 🌐 GitHub: https://github.com/Kommuru-Jayavardhan-Reddy
 
